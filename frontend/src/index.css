@@ -268,3 +268,22 @@ body {
   transform: translate(-50%, -50%);
   z-index: 9999;
 }
+
+
+/* Optimized for reTerminal 1280x720 Landscape */
+html {
+  font-size: 22px; /* Reduced from 28px */
+}
+
+.app-container {
+  padding: 0.5rem;
+  gap: 0.75rem;
+}
+
+.time-value {
+  font-size: 2rem;
+}
+
+.ticker-container {
+  margin-top: 4px;
+}
